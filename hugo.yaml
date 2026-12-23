@@ -1,0 +1,147 @@
+baseURL: "https://crukz.zip/"
+title: crukz.zip
+paginate: 5
+theme: PaperMod
+
+enableRobotsTXT: false
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+params:
+  env: production # to enable google analytics, opengraph, twitter-cards and schema.
+  title: crukz.zip
+  description: "crukz.zip"
+  keywords: [blog, Cianan L, crukz, crukz.zip, crukz404, cybersecurity, hacking, appsec, offsec, cybersec]
+  author: crukz404
+  images: ["/assets/icons/apple-touch-icon.png"]
+  DateFormat: "January 2, 2006"
+  defaultTheme: auto # dark, light
+  disableThemeToggle: false
+
+  ShowReadingTime: true
+  ShowShareButtons: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: false
+  ShowCodeCopyButtons: true
+  ShowWordCount: true
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  disableSpecial1stPost: true
+  disableScrollToTop: false
+  disableShare: true
+  comments: false
+  hidemeta: false
+  hideSummary: false
+  showtoc: false
+  tocopen: false
+
+  assets:
+    # disableHLJS: true # to disable highlight.js
+    # disableFingerprinting: true
+    favicon: "/assets/icons/favicon.png"
+    favicon16x16: "/assets/icons/favicon-16x16.png"
+    favicon32x32: "/assets/icons/favicon-32x32.png"
+    apple_touch_icon: "/assets/icons/apple-touch-icon.png"
+    safari_pinned_tab: "/assets/icons/apple-touch-icon.png"
+
+  label:
+    text: ">_crukz.zip"
+    icon: "/assets/icons/apple-touch-icon.png"
+    iconHeight: 35
+
+  # profile-mode
+  profileMode:
+    enabled: false # needs to be explicitly set
+    title: ExampleSite
+    subtitle: "This is subtitle"
+    imageUrl: "<img location>"
+    imageWidth: 120
+    imageHeight: 120
+    imageTitle: my image
+    buttons:
+      - name: Posts
+        url: posts
+      - name: Tags
+        url: tags
+
+  # home-info mode
+  homeInfoParams:
+    Title: "crukz"
+    Content: |
+        A.K.A. Cianan L.\
+        \
+        OffSec/AppSec/CyberSec.\
+        \
+        These are my adventures in hacking and other things I think are interesting.
+
+
+  socialIcons:
+    - name: email
+      url: "mailto:cianan@crukz.zip"
+    - name: signal
+      url: "https://signal.me/#eu/v_XCg6VdS0LpF5k-QYLDtuhmsE5jTqZwvB6Z7hVySqo8ssm1aoBMYZhQ88ku_-zO"
+    - name: discord
+      url: "https://discord.com/users/295141709782974474"
+    - name: linkedin
+      url: "https://linkedin.com/in/ciananl"
+    - name: github
+      url: "https://github.com/crukz404"
+    - name: hackthebox
+      url: "https://profile.hackthebox.com/profile/019e4d17-0a51-7092-9466-b1a5379f0f66"
+
+  cover:
+    hidden: true # hide everywhere but not in structured data
+    hiddenInList: false # hide on list pages and home
+    hiddenInSingle: false # hide on single page
+
+  # for search
+  # https://fusejs.io/api/options.html
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    limit: 10 # refer: https://www.fusejs.io/api/methods.html#search
+    keys: ["title", "permalink", "summary", "content"]
+menu:
+  main:
+    - identifier: about
+      name: whoami
+      url: /about/
+      weight: 10
+    - identifier: posts
+      name: posts
+      url: /posts/
+      weight: 20
+    - identifier: search
+      name: grep
+      url: /search/
+      weight: 30
+    - identifier: tags
+      name: tags
+      url: /tags/
+      weight: 40
+
+# Read: https://github.com/adityatelange/hugo-PaperMod/wiki/FAQs#using-hugos-syntax-highlighter-chroma
+pygmentsUseClasses: true
+markup:
+  highlight:
+    noClasses: false
+    # anchorLineNos: true
+    # codeFences: true
+    # guessSyntax: true
+    # lineNos: true
+    # style: monokai
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON # necessary for search
